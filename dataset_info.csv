@@ -1,0 +1,4 @@
+nombre_archivo,clase_real,prediccion_modelo,confianza_porcentaje,resolucion_origen
+ejemplo_mujer.jpg,mujer,mujer,98.4,640x480
+ejemplo_hombre.jpg,hombre,hombre,95.1,640x480
+rostro_incierto.jpg,mujer,incierto,51.2,150x150

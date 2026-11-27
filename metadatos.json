@@ -1,0 +1,17 @@
+{
+    "nombre_proyecto": "Clasificador de Genero Facial (Rasgos)",
+    "version": "5.0",
+    "arquitectura": "CNN Personalizada",
+    "entrada_forma": [
+        150,
+        150,
+        3
+    ],
+    "normalizacion": "/255.0",
+    "clases": {
+        "0": "Mujer",
+        "1": "Hombre"
+    },
+    "autor": "Colab Composer",
+    "descripcion": "Modelo de Red Neuronal Convolucional entrenado con Keras para clasificar rasgos de género a partir de imágenes faciales alineadas."
+}
